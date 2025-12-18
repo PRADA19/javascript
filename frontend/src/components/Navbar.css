@@ -1,0 +1,12 @@
+.navbar{
+    display: flexbox;
+    justify-content: space-around;
+    background-color: bisque;
+    font-style: italic;
+    font-size: larger;
+    font-weight:lighter;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.navbar a:hover{
+    color: plum;
+}  
